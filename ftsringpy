@@ -24,3 +24,44 @@ python_marks = 92
 sql_marks = 88
 avg = (python_marks + sql_marks)/2
 print(f"Student is {name},her average is {avg}")
+
+csv_file = "123, Shivani, 56, 2026-06-01,F"
+print(csv_file.split(","))
+
+print("ha"*7)
+
+text = "Gippy"
+print(text[0:3])
+
+date = "2026-09-10"
+print(date[0:4:2])
+
+#Extract the date 
+print (date[5:7])
+
+#Extract the month
+print(date[8:])
+
+#White space removal
+text_new = " Nancy "
+print(text_new.lstrip(" "))
+print(text_new.rstrip(" "))
+print(text_new.strip(" "))
+
+#Strip() can be used to remove anything from the text
+text_nd ="88888hjklmnv000000".strip("8,0")
+print(text_nd)
+
+#Whitespace cleanup using len()
+name ="Deendayalnadda    "
+print(len(name))
+
+name ="Deendayalnadda    "
+print(len(name.strip()))
+
+# Case Conversions
+text2 = "NINEFIFTYSEVEN ONEHUNDRED TWENTYTHREE"
+print(text2.lower())
+
+text3 ="lower back is itching"
+print(text3.upper())
